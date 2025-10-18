@@ -1,0 +1,109 @@
+body {
+  margin: 0;
+  font-family: 'Abel', sans-serif;
+  background-color: #E0E0E6;
+  color: #000;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+header.main-header {
+  background: linear-gradient(90deg, #6C7173, #3E3F40);
+  color: #fff;
+  text-align: center;
+  padding: 20px 0;
+  font-family: 'Abhaya Libre', serif;
+}
+
+header h1 {
+  font-weight: 800;
+  font-size: 1.8rem;
+}
+
+main {
+  flex: 1;
+  padding: 40px 20px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.task-section {
+  background-color: #FDFDFD;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.25);
+  padding: 40px 50px;
+  margin-bottom: 40px;
+}
+
+.task-section h2 {
+  font-family: 'Abhaya Libre', serif;
+  font-weight: 800;
+  font-size: 1.6rem;
+  color: #3E3F40;
+  margin-bottom: 15px;
+}
+
+.task-section p {
+  margin-bottom: 25px;
+  color: #444;
+  line-height: 1.5;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+input,
+textarea {
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-family: inherit;
+  font-size: 1rem;
+  transition: border-color 0.3s;
+}
+
+input:focus,
+textarea:focus {
+  border-color: #6C7173;
+  outline: none;
+}
+
+button {
+  background: linear-gradient(90deg, #6C7173, #3E3F40);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 25px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease, box-shadow 0.3s ease;
+  align-self: flex-start;
+}
+
+button:hover {
+  background: #7c8183;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.25);
+}
+
+footer {
+  background-color: #3F4041;
+  color: #fff;
+  text-align: center;
+  padding: 8px 0;
+  font-size: 0.9rem;
+}
